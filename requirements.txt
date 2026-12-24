@@ -3,5 +3,5 @@
 # Installer les trois est le plus simple si tu veux les trois modèles.
 
 zai-sdk>=0.2.3
-openai>=3.68.0
+openai>=3.74.1
 dashscope>=2.1.7
